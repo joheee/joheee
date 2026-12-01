@@ -1,7 +1,7 @@
 # Johevin Blesstowi
 Cloud Architect & DevOps Engineer with 3+ years of experience designing resilient, automated infrastructure built for high availability and peace of mind
 
-## 🚀 Next Milestone (s)
+## 🚀 Next Milestone(s)
 - HashiCorp Certified Terraform Associate (004)
 - AWS Solution Architect Associate (SAA)
 - Build my [personal website](https://www.johe.my.id)
