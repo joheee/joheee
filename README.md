@@ -8,7 +8,7 @@ Cloud Architect & DevOps Engineer with 3+ years of experience designing resilien
 
 ## 🛠️ Technical Focus
 - **Orchestration:** Docker & Kubernetes
-- **Infrastructure as Code:** Terraform
+- **IaC:** Terraform
 - **Cloud Platforms:** AWS & GCP
 
 ## 🤝 Connect with me
